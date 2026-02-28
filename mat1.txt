@@ -1,0 +1,13 @@
+# Read mxn matrix and print biggest and smallest numbers 
+import  numpy 
+m=int(input("Enter number of rows "))
+n=int(input("Enter number of columns "))
+print("Enter",m,"x",n,"matrix")
+arr=[]
+for i in range(m):
+    row=list(map(int,input().split()))
+    arr.append(row)
+matrix=numpy.matrix(arr)
+print("Given Matrix\n", matrix)
+print("Biggest number = ", matrix.max())
+print("Smallest number", matrix.min())
